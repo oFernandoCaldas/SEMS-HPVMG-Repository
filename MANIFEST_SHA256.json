@@ -405,11 +405,6 @@
     "sha256": "39dfb139b481c63da8cd5c9b6b048af4627d0fbacecb838d633b09e713fb138d"
   },
   {
-    "file": "training_pipeline/__pycache__/sgie_estimators.cpython-312.pyc",
-    "bytes": 1963,
-    "sha256": "a68b19bbea91f3566170c2b8477eaec1a0d82de4076ec1991aa75e64604decb3"
-  },
-  {
     "file": "training_pipeline/comparacao_v2_v3/COMPARACAO_V2_V3.md",
     "bytes": 5143,
     "sha256": "c927f29f62e22cb17dcd40f86178aa0ec7587fdb0ce64d6b09eae3b601c637c2"
