@@ -1,0 +1,19 @@
+P02) Obtenção das previsões meteorológicas
+
+AO ACIONAR a obtenção de dados meteorológicos:
+
+    DEFINIR o dia de interesse no fuso da instalação
+
+    SOLICITAR ao Open-Meteo as previsões horárias desse dia
+
+    EXTRAIR horários, GHI, temperatura e velocidade do vento
+
+    IDENTIFICAR registros inválidos
+
+    PREPARAR GHI, temperatura e vento para a previsão de geração
+
+    PREPARAR temperatura e vento para a análise de alarmes
+
+    ENCAMINHAR os dados às respectivas rotinas
+
+FIM

@@ -1,0 +1,35 @@
+{
+  "natureza": "validacao externa retrospectiva; sem treinamento, ajuste ou selecao por campanha",
+  "periodo": "2026-08-01 a 2026-08-31",
+  "baseline_persistencia": "2026-07-31 ate a disponibilidade teorica 21h; previsao t-24h",
+  "alvo": "SystemProduction (kWh)",
+  "regra_intervalo": "SystemProduction(t) representa [t,t+1h)",
+  "GHI": "GHI(t+1h), recurso de Open-Meteo no timestamp seguinte",
+  "zenite": "recalculado em t+30min; limite 90 graus",
+  "temperatura_vento": "mantidos em t; vento km/h convertido para m/s na entrada normalizada original",
+  "horarios_agosto": 744,
+  "elegiveis_V2": 337,
+  "elegiveis_V3": 311,
+  "intersecao_elegivel_V2_V3": 310,
+  "V3_apenas": 1,
+  "V2_apenas": 27,
+  "zeros_geracao_agosto": 83,
+  "zeros_virtuais_excluidos_conforme_regra": 321,
+  "intervalos_sem_GHI_tmais1": 1,
+  "ultima_fonte_GHI_disponivel": "2026-08-31 23:00 local",
+  "faltante_para_ultima_hora": "01/09/2026 00:00, portanto previsao V3 nao produzida nesse intervalo",
+  "modelos_sha256": {
+    "KRR": "8c5174b01eb6229df5c9e60995b0fa0412dd1bf552355e50a42089b7eccd365a",
+    "MLP": "ef1406ad1e45ef868838e1a5848de2bd038769b4894a7fb70e54a21a2ef9a70c",
+    "SVR": "7d02e598df6f154e4158f98a948576961499b641118a7f9a8c7fbf2b22ac3f67",
+    "XGBoost": "047c3f52982ef9b00acbb6774063eec1a93b34b6454e66e6aa1263137c86572c"
+  },
+  "limites_superiores_modelo_kWh": {
+    "KRR": 8.26,
+    "MLP": 8.26,
+    "SVR": 8.26,
+    "XGBoost": 8.26
+  },
+  "disponibilidade_real_da_meteorologia": "nao fornecida; a campanha usa historico observado e nao boletins arquivados com issued_at",
+  "observacao": "As métricas V3 usam previsões limitadas dos modelos exportados. O script só executa inferência nas linhas elegíveis; as demais permanecem sem previsão V3 no arquivo horário."
+}

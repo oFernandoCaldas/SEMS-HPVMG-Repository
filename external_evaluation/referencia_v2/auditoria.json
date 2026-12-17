@@ -1,0 +1,30 @@
+{
+  "periodo": "2026-08-01 a 2026-08-31",
+  "baseline_apenas": "2026-07-31",
+  "alvo": "Rendimento do inversor (kWh), confirmado pelo usuário",
+  "natureza": "validacao externa retrospectiva com meteorologia historica",
+  "retreinamento": false,
+  "horas": 744,
+  "horas_elegiveis": 337,
+  "dias": 31,
+  "geracao_zero": 83,
+  "positivos_fora_solar": 323,
+  "solar_geracao_positiva": 338,
+  "excluidos_persistencia_entre_solares_positivos": 1,
+  "energia_total_inversor_kWh": 561.5,
+  "energia_avaliada_kWh": 547.6700000000001,
+  "modelos_sha256": {
+    "KRR": "5047092996aacb7f60af2041b28b3c2947e709387a68d663facf7f2fa7c8393c",
+    "MLP": "06c7f07b481dbe6d5252355de5f1585470ac5e49e4304a0ebd30de8f1523c8ee",
+    "SVR": "85b3875abe6d82442f1f07256bdef059acfeb248f642396d434c2999363bd695",
+    "XGBoost": "6009e2e84a75ceaab54655d26bda267d71aab3f4168cd61733cbf41402f0f108"
+  },
+  "limites_superiores_kWh": {
+    "KRR": 8.26,
+    "MLP": 8.26,
+    "SVR": 8.26,
+    "XGBoost": 8.26
+  },
+  "available_at": "ausente; disponibilidade histórica assumida no encerramento do intervalo",
+  "timestamps": "preservados; fim do intervalo conforme protocolo de treinamento; relatório Huawei não explicita esta convenção"
+}

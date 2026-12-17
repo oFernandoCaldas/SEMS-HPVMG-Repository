@@ -1,0 +1,120 @@
+INICIO 2024-08 KRR
+INICIO 2024-08 MLP
+INICIO 2024-08 SVR
+INICIO 2024-09 MLP
+INICIO 2024-08 XGBoost
+INICIO 2024-09 KRR
+BUSCA 2024-08 XGBoost 12 192
+BUSCA 2024-08 XGBoost 24 192
+BUSCA 2024-08 KRR 12 72
+BUSCA 2024-09 KRR 12 72
+BUSCA 2024-08 XGBoost 36 192
+BUSCA 2024-08 SVR 12 96
+BUSCA 2024-08 KRR 24 72
+BUSCA 2024-08 XGBoost 48 192
+BUSCA 2024-09 KRR 24 72
+BUSCA 2024-08 XGBoost 60 192
+BUSCA 2024-08 XGBoost 72 192
+BUSCA 2024-08 KRR 36 72
+BUSCA 2024-09 KRR 36 72
+BUSCA 2024-08 MLP 12 72
+BUSCA 2024-08 XGBoost 84 192
+BUSCA 2024-08 SVR 24 96
+BUSCA 2024-09 MLP 12 72
+BUSCA 2024-08 XGBoost 96 192
+BUSCA 2024-08 KRR 48 72
+BUSCA 2024-09 KRR 48 72
+BUSCA 2024-08 XGBoost 108 192
+BUSCA 2024-08 SVR 36 96
+BUSCA 2024-08 XGBoost 120 192
+BUSCA 2024-08 KRR 60 72
+BUSCA 2024-09 KRR 60 72
+BUSCA 2024-08 XGBoost 132 192
+BUSCA 2024-08 MLP 24 72
+BUSCA 2024-08 XGBoost 144 192
+BUSCA 2024-08 SVR 48 96
+BUSCA 2024-09 MLP 24 72
+BUSCA 2024-08 XGBoost 156 192
+BUSCA 2024-08 KRR 72 72
+BUSCA 2024-09 KRR 72 72
+CONCLUIDO 2024-08 KRR {"rodada": "2024-08", "modelo": "KRR", "candidato": 24, "parametros": {"alpha": 0.08489588055557637, "coef0": 1.0, "degree": 2, "gamma": 0.001749670105629664, "kernel": "polynomial"}, "RMSE_validacao": 1.4386205141923512, "candidatos_validos": 72, "candidatos_total": 72, "semente_selecao": 42, "estabilidade": "deterministico", "artefatos": {"predicoes_teste.csv": "523a894d89708c81df53201dd779dc4f267f5eba652b4e65ee7d8b7ea724aea7", "divisoes_resumo.csv": "10399d71f4459fa7021ed1d6c684683a962337edf72c080474a520d278e2d263", "diagnosticos.jsonl": "289f60b61a5e554b3ef5e9b5c8c6b8a43378699e420a2c14be467614cf452397", "divisoes_dias.csv": "aca18dec7b7fbda967d3947b7203f2062ca998caae42989e3a256f0242e9ac8b", "diagnosticos_reajuste.json": "6f7ace283b35f82ee2876b8e61727779003fc0d452e0cce271d6e3e69515adf8", "busca.csv": "fc747c22e03ab3e3125d45e7efb96059dca05643b11d2d45239efbf45155205b", "modelo.joblib": "7a6973856a8034ca0cb6f9cee2aed78c158a8374382abaea4ef64947a52fe2a3", "metricas_externas.csv": "832d9a6da259239f24aba8155800de058f0925aa3cd668b55cba7fe1deac5780", "metricas_internas.csv": "fa7077a830505c433ecd6ec03a201e3e4ee250e00849a25a1497a6c355010ed5"}}
+INICIO 2024-09 SVR
+CONCLUIDO 2024-09 KRR {"rodada": "2024-09", "modelo": "KRR", "candidato": 65, "parametros": {"alpha": 2.568386730418734, "coef0": 1.0, "degree": 3, "gamma": 0.05718030235668149, "kernel": "polynomial"}, "RMSE_validacao": 1.4362138578826709, "candidatos_validos": 72, "candidatos_total": 72, "semente_selecao": 42, "estabilidade": "deterministico", "artefatos": {"predicoes_teste.csv": "44792bf225e05c2c6c3d2b546965a3723d480f3f3120a8e57333ab4d61744706", "divisoes_resumo.csv": "07a764f1f08a24fcb5aa20d694e3ac79d59c9fc31e3c047490a37aaba6556ed8", "diagnosticos.jsonl": "b03a9992322b6531e62d69810e3cf97b4abb4d0043c30571310fd9304483eeeb", "divisoes_dias.csv": "e71baf15f75684e993d8a24b3b897f487063c13fb199fdb72615cd086efa8340", "diagnosticos_reajuste.json": "1cdc71cf36e25fa8a9dd4bb8b09acb1f4aa2fb9986640cfc7644973ca40458b0", "busca.csv": "613123b73ccaf63e5c0c8ab4dbd394ab5b891b426c0975e8136da87725e82fa2", "modelo.joblib": "460d58605caa2c3631cc88dfac6b8e1790568c6dd94570102006cf789767a303", "metricas_externas.csv": "8ab1e3744132255d2e6050c93faf819a9879e0861f0b98a172b9cf224e3fa852", "metricas_internas.csv": "f73bf0d195db6e6390c8215467663b9bb74855e0bd2eb2e5264e53e82ab7c606"}}
+INICIO 2024-09 XGBoost
+BUSCA 2024-09 XGBoost 12 192
+BUSCA 2024-08 XGBoost 168 192
+BUSCA 2024-09 XGBoost 24 192
+BUSCA 2024-08 MLP 36 72
+BUSCA 2024-08 SVR 60 96
+BUSCA 2024-08 XGBoost 180 192
+BUSCA 2024-09 XGBoost 36 192
+BUSCA 2024-08 XGBoost 192 192
+BUSCA 2024-09 SVR 12 96
+CONCLUIDO 2024-08 XGBoost {"rodada": "2024-08", "modelo": "XGBoost", "candidato": 51, "parametros": {"colsample_bytree": 1.0, "learning_rate": 0.022362002792007507, "max_depth": 2, "min_child_weight": 2, "n_estimators": 200, "reg_alpha": 0.0, "reg_lambda": 3.654824956670709, "subsample": 0.85}, "RMSE_validacao": 1.4627565081072762, "candidatos_validos": 192, "candidatos_total": 192, "semente_selecao": 42, "estabilidade": "reajuste_com_parametros_fixos_nao_reselecao", "artefatos": {"predicoes_teste.csv": "7f61b1bf2ac2c1fb0416e567ddea84dd8e65a3bce1170f3fcd8a25f3281759fe", "divisoes_resumo.csv": "10399d71f4459fa7021ed1d6c684683a962337edf72c080474a520d278e2d263", "modelo_seed_17.joblib": "6fb1d83b02d22a1d5217899c4d6a9ca89c4db4292129c0d816559e7de8678c47", "diagnosticos.jsonl": "43ec2c63528299219e68ab800d25b2cf8578b426a8769a2ed4cfbb5bc875ff55", "divisoes_dias.csv": "aca18dec7b7fbda967d3947b7203f2062ca998caae42989e3a256f0242e9ac8b", "estabilidade_metricas.csv": "d460b130d103eeab4325feb51c74e7fd71f2ff4164aee7ef614e35c906a6cb0d", "diagnosticos_reajuste.json": "f3fab215e8e358966e7a01888c739c87e3cb6948869e8745728bd8aa9aa07a1c", "diagnostico_seed_73.json": "c3cf9ca31cdd6398d0ffb95827bcc300c09e5a78169e3b0407022e13a95fef8a", "busca.csv": "df5df8bb960744301341b55d411d841d63093270caefeb073ec0383942755ce2", "modelo.joblib": "81a1472d7c591a785359bf9e01614debc24dac76fd2c8585dd1effb576f8dd60", "predicoes_seed_17.csv": "242d412114947a25067aa35d8d07e001056fbf4f11c223530cf64447a8a7dafa", "metricas_externas.csv": "17efbffb1eb95c1cef4a45d468a46ae25255c773aaa2d271d18439d2bca4c8dc", "predicoes_seed_73.csv": "f7e92ed9f85758f950fd167709a323fea9f82964ac8aa5d2521551bc1bed7015", "diagnostico_seed_17.json": "dec07f2ccbaf0269c4c711edc694e561b203d5ba57f9e83b73559e3426a9d369", "metricas_internas.csv": "e529fd8cfc96e753d19ab2d82daad3038c39516da81444fe4159f3d42628835f", "modelo_seed_73.joblib": "2a789d7fa3bbff076c298014a1bf34a6084937533b32c391a3a5fef6e009a5b4"}}
+INICIO 2024-10 KRR
+BUSCA 2024-09 MLP 36 72
+BUSCA 2024-09 XGBoost 48 192
+BUSCA 2024-09 XGBoost 60 192
+BUSCA 2024-10 KRR 12 72
+BUSCA 2024-09 XGBoost 72 192
+BUSCA 2024-08 SVR 72 96
+BUSCA 2024-09 XGBoost 84 192
+BUSCA 2024-10 KRR 24 72
+BUSCA 2024-09 SVR 24 96
+BUSCA 2024-09 XGBoost 96 192
+BUSCA 2024-10 KRR 36 72
+BUSCA 2024-09 XGBoost 108 192
+BUSCA 2024-08 SVR 84 96
+BUSCA 2024-09 SVR 36 96
+BUSCA 2024-09 XGBoost 120 192
+BUSCA 2024-09 XGBoost 132 192
+BUSCA 2024-10 KRR 48 72
+BUSCA 2024-09 XGBoost 144 192
+BUSCA 2024-09 XGBoost 156 192
+BUSCA 2024-09 SVR 48 96
+BUSCA 2024-08 MLP 48 72
+BUSCA 2024-10 KRR 60 72
+BUSCA 2024-08 SVR 96 96
+CONCLUIDO 2024-08 SVR {"rodada": "2024-08", "modelo": "SVR", "candidato": 65, "parametros": {"C": 49.81272247471685, "epsilon": 0.7128368818976306, "gamma": 0.0023668768020487416, "kernel": "rbf"}, "RMSE_validacao": 1.4327595886932076, "candidatos_validos": 96, "candidatos_total": 96, "semente_selecao": 42, "estabilidade": "deterministico", "artefatos": {"predicoes_teste.csv": "56ad3d8c53e612593222b009c44e0081d2fd59c967b2b072afbfa23431cf7a23", "divisoes_resumo.csv": "10399d71f4459fa7021ed1d6c684683a962337edf72c080474a520d278e2d263", "diagnosticos.jsonl": "19853dda286404ea45aa51fb84d9cf75277b210e9ee3d9ed562cb02bf38a7a60", "divisoes_dias.csv": "aca18dec7b7fbda967d3947b7203f2062ca998caae42989e3a256f0242e9ac8b", "diagnosticos_reajuste.json": "6daa10a2ab17aa7ddd9fd976c4750af50b9594637a8a04dd8a208a33e3b94908", "busca.csv": "732d519973a7adbc378f4109b3a1e3a230354c9e9fbd2830235210d29cfd853a", "modelo.joblib": "92198c22309d724c3cb873a80b204a1dcca12032cd3291210513926976163b17", "metricas_externas.csv": "fe02ab4d5c636dabe1a881ba772f56cfe9a30833d71acb875d68726635638efd", "metricas_internas.csv": "efe17bbb6787299d12f0194a499d8ee70ec18a9a8397dc25add1c24223fced51"}}
+BUSCA 2024-09 MLP 48 72
+INICIO 2024-10 MLP
+BUSCA 2024-09 XGBoost 168 192
+BUSCA 2024-10 KRR 72 72
+BUSCA 2024-09 XGBoost 180 192
+CONCLUIDO 2024-10 KRR {"rodada": "2024-10", "modelo": "KRR", "candidato": 65, "parametros": {"alpha": 2.568386730418734, "coef0": 1.0, "degree": 3, "gamma": 0.05718030235668149, "kernel": "polynomial"}, "RMSE_validacao": 1.505118484320464, "candidatos_validos": 72, "candidatos_total": 72, "semente_selecao": 42, "estabilidade": "deterministico", "artefatos": {"predicoes_teste.csv": "b10aecc7cd53add2d5b7d481b1339c619eaeb4e8a898159ecc1c064e8c6e1b0c", "divisoes_resumo.csv": "8c94e489388e1fdfcb8022df5cf63106965bab7d6040cc9447eff166d8178572", "diagnosticos.jsonl": "af125c6d0907240da7bc654ca3427682da0862f58128314be5290cd6c8eb5055", "divisoes_dias.csv": "9aa220f0e1bce1b50bcd5d50471435fd79ced866b25f0d684547fd516c76bcff", "diagnosticos_reajuste.json": "275f9fb55b8d7b7fc987d5f8f54d9b3e0b2a4855e02d14f40f1ee521c55b721f", "busca.csv": "ce70f2e689d69270bf3734089058f65ddf8ae4d4b464d76539735040a2e258eb", "modelo.joblib": "ecf41c5c0426bb806ac72eaf0fad1e2dc9deb71ac8bfe553cd342200eae9bdf3", "metricas_externas.csv": "c99ab2dee3bea550f5fe219d854231c98d59fe2fb2ee211e04871c5c92d324f1", "metricas_internas.csv": "a20df0a6b35b38046b727b1e801b563be70f9df8b7e881d135a4e95171f8d342"}}
+BUSCA 2024-09 SVR 60 96
+INICIO 2024-10 SVR
+BUSCA 2024-09 XGBoost 192 192
+CONCLUIDO 2024-09 XGBoost {"rodada": "2024-09", "modelo": "XGBoost", "candidato": 160, "parametros": {"colsample_bytree": 0.7, "learning_rate": 0.020388812263088984, "max_depth": 2, "min_child_weight": 8, "n_estimators": 400, "reg_alpha": 0.01, "reg_lambda": 3.062733673011031, "subsample": 0.7}, "RMSE_validacao": 1.4478652582911777, "candidatos_validos": 192, "candidatos_total": 192, "semente_selecao": 42, "estabilidade": "reajuste_com_parametros_fixos_nao_reselecao", "artefatos": {"predicoes_teste.csv": "cc95d06ba47c6b6b02f7ea69d566d23bdcd33652537abac7506c06937a255048", "divisoes_resumo.csv": "07a764f1f08a24fcb5aa20d694e3ac79d59c9fc31e3c047490a37aaba6556ed8", "modelo_seed_17.joblib": "424cd847e1b411d8d52679d9711ab64c0ba12035ac5dc7fb27dfcf9edaa72a52", "diagnosticos.jsonl": "7d3061da84d27b13c375a8056921b18dcdb4217aa87cbccd0008a73a81af06be", "divisoes_dias.csv": "e71baf15f75684e993d8a24b3b897f487063c13fb199fdb72615cd086efa8340", "estabilidade_metricas.csv": "2e29134737dcb6a9804fd3ffc9b4d0fb61b460ade3bd606c6ed2a82cd22fc0a9", "diagnosticos_reajuste.json": "99553db77289278a7ed87bdd93c6b3869c38d689da5a8df78a2867df9fc06615", "diagnostico_seed_73.json": "68f0c2a043a8ea7d80223af2340c6120e828b5405167f631d47d4d5102cdf8ce", "busca.csv": "4dca5ab1381e78d1598f1e1fc1df21bb93edbb91c2919e291c51828d93f29f98", "modelo.joblib": "31bbaea24da59b42f5eb5225dcebcaf3e208e547ffb14f7ee5556215b28442c9", "predicoes_seed_17.csv": "2cd0a781cbea29dbd45b6080aec44214f03e8a99d29770bc1f874b5bd0e8343f", "metricas_externas.csv": "c2fc5b81ecbe5f8f2dbcc6a189959733cb4cc7c779d36d7b33edabecaedab2ca", "predicoes_seed_73.csv": "54dd7970bbd9078524657c885c88efe1b98c847eacc51f38c2304935cc7c958b", "diagnostico_seed_17.json": "aaaebe8d1741529adc1d87d069f1d31afbf0a20c61bedc5c0e639be5db03caef", "metricas_internas.csv": "7a4aeab1ed999d3fbb4279f3c591235f738f86f3915917bcdeb33608e9c5ae53", "modelo_seed_73.joblib": "18b26d23f2f993b4fe03abc9ac408712a0a241f435212e7285983dc421bf3454"}}
+INICIO 2024-10 XGBoost
+BUSCA 2024-10 XGBoost 12 192
+BUSCA 2024-10 XGBoost 24 192
+BUSCA 2024-10 SVR 12 96
+BUSCA 2024-10 XGBoost 36 192
+BUSCA 2024-09 SVR 72 96
+BUSCA 2024-10 XGBoost 48 192
+BUSCA 2024-10 MLP 12 72
+BUSCA 2024-08 MLP 60 72
+BUSCA 2024-10 XGBoost 60 192
+BUSCA 2024-09 MLP 60 72
+BUSCA 2024-10 XGBoost 72 192
+BUSCA 2024-10 SVR 24 96
+BUSCA 2024-10 XGBoost 84 192
+BUSCA 2024-09 SVR 84 96
+BUSCA 2024-10 XGBoost 96 192
+BUSCA 2024-10 SVR 36 96
+BUSCA 2024-10 XGBoost 108 192
+BUSCA 2024-10 XGBoost 120 192
+BUSCA 2024-09 SVR 96 96
+CONCLUIDO 2024-09 SVR {"rodada": "2024-09", "modelo": "SVR", "candidato": 65, "parametros": {"C": 49.81272247471685, "epsilon": 0.7128368818976306, "gamma": 0.0023668768020487416, "kernel": "rbf"}, "RMSE_validacao": 1.4284116209004487, "candidatos_validos": 96, "candidatos_total": 96, "semente_selecao": 42, "estabilidade": "deterministico", "artefatos": {"predicoes_teste.csv": "eae55f8ddd2d984dcec8188829cdb1174eeb26fa099e24f71e4677ec79c6ad46", "divisoes_resumo.csv": "07a764f1f08a24fcb5aa20d694e3ac79d59c9fc31e3c047490a37aaba6556ed8", "diagnosticos.jsonl": "17062186ab1d5567c9f40287bbbdf77830b9177f2acdfb7331832bc284660d1c", "divisoes_dias.csv": "e71baf15f75684e993d8a24b3b897f487063c13fb199fdb72615cd086efa8340", "diagnosticos_reajuste.json": "09645dde09e15be6a6712fb09ca356e480b3e212a22f7f81bf39986b01bf85f5", "busca.csv": "5d0513df1bd98ca1b26edaf41c616db47d2414946f716dd14604d61389153912", "modelo.joblib": "7c494f1533bfbd064e33d1d63b0f57bbb5ec02dd3cbfbd26f7451fece6dc2dd3", "metricas_externas.csv": "9a7072b09655b11ad8b7ddc0a29ea41fe554bfd6e96fbc1cdc19d0fb803cc038", "metricas_internas.csv": "6a0118d0af76493d7b92d6f9e96318c9c2b6a68e3f683f50d35a20894f70d764"}}
+INICIO 2024-11 KRR
+BUSCA 2024-10 MLP 24 72
+BUSCA 2024-10 XGBoost 132 192
+BUSCA 2024-10 XGBoost 144 192
+BUSCA 2024-11 KRR 12 72
+BUSCA 2024-10 SVR 48 96
+BUSCA 2024-08 MLP 72 72
+BUSCA 2024-11 KRR 24 72
+BUSCA 2024-10 XGBoost 156 192
+BUSCA 2024-09 MLP 72 72
+CONCLUIDO 2024-08 MLP {"rodada": "2024-08", "modelo": "MLP", "candidato": 29, "parametros": {"activation": "tanh", "alpha": 0.45851061452643416, "batch_size": 64, "hidden_layer_sizes": [50], "learning_rate_init": 0.00862520984522825}, "RMSE_validacao": 1.430280387855407, "candidatos_validos": 72, "candidatos_total": 72, "semente_selecao": 42, "estabilidade": "reajuste_com_parametros_fixos_nao_reselecao", "artefatos": {"predicoes_teste.csv": "7c5e22a4adf60e69ffe7d59204eb09f73999c4c87f7ada37bf1014dc79ca7d12", "divisoes_resumo.csv": "10399d71f4459fa7021ed1d6c684683a962337edf72c080474a520d278e2d263", "modelo_seed_17.joblib": "7dfe055fd3a0f11c0d4ffd3893aedf2564a370c67014554519c51c1043d83f5b", "diagnosticos.jsonl": "879830449ce1987be2d84fa40fbb516970eec96b16024b9a1ec5f9bcddb30eee", "divisoes_dias.csv": "aca18dec7b7fbda967d3947b7203f2062ca998caae42989e3a256f0242e9ac8b", "estabilidade_metricas.csv": "d8b14157b5f0a2f3de80a51644aa77863e342403ef46f71f33e9815844893836", "diagnosticos_reajuste.json": "932835f862cf45e7b91923d21b545a98e5c4d76f83e45c69a54cd1a9c0b25244", "diagnostico_seed_73.json": "74ca04ef3ace7ec8a149a4454e156c4af866165c03aa414cdaea58d2813a5c70", "busca.csv": "df500d8f65d275dfa1a565848d57996999bb7d514c12dbbc9a4a0ab82576b8c6", "modelo.joblib": "bcfd205b371caaa01e98abd6f286b22b7d995e73bfbdfc447b71681dae591b53", "predicoes_seed_17.csv": "9836f5f2f71a6890a93071bd792f01a816691677e771f9a4037f1f8596d50363", "metricas_externas.csv": "94dc2876d34341234c424dc5a8fd8d43bd973282e4980f51006c924928ea8552", "predicoes_seed_73.csv": "2f92c2affb081ed6b174a5ee34f9e752685dc6cc785647084b070f6d90e5a191", "diagnostico_seed_17.json": "fa407dfdbae9fb365b0d23df891b0b451506349a07cbcf9f2bdaaaf44ef7c04e", "metricas_internas.csv": "eaa2dce877d67e3ac42b7ea4d886a0a71fbf0323e679327f6ead0523dedcc130", "modelo_seed_73.joblib": "be03163230df53311841527e0927bafcb595bfa7cad352384af3fc282d8dc4d2"}}

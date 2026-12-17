@@ -1,0 +1,31 @@
+P05) Consulta conversacional ao banco de dados
+
+AO RECEBER uma pergunta do operador:
+
+    PREPARAR o prompt com a pergunta e as instruções de consulta
+
+    REPRESENTAR ontem e amanhã pelos respectivos dias completos
+
+    SOLICITAR à LLM uma consulta em InfluxQL
+
+    EXTRAIR a consulta e REMOVER formatações externas
+
+    SE a consulta não iniciar com SELECT:
+        INFORMAR consulta inválida
+        ENCERRAR
+    FIM SE
+
+    SE a medição não pertencer ao conjunto permitido:
+        INFORMAR consulta inválida
+        ENCERRAR
+    FIM SE
+
+    EXECUTAR a consulta no InfluxDB
+
+    ORGANIZAR os valores e a estatística solicitada
+
+    SOLICITAR à LLM uma resposta textual baseada no resultado
+
+    APRESENTAR a resposta no painel
+
+FIM

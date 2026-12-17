@@ -1,0 +1,5 @@
+modelo,delta_RMSE_V3_menos_V2_kWh,IC95_inferior,IC95_superior,bloco_dias,replicacoes,interpretacao
+KRR,-0.32860676169248104,-0.3748321554661102,-0.2868369069370792,7,2000,exploratorio_condicional_as_previsoes; sem ajuste e selecao por bootstrap
+MLP,-0.3391609083018725,-0.3883803298540635,-0.2918773464610319,7,2000,exploratorio_condicional_as_previsoes; sem ajuste e selecao por bootstrap
+SVR,-0.31888785337597847,-0.3696081954261585,-0.27406106805847197,7,2000,exploratorio_condicional_as_previsoes; sem ajuste e selecao por bootstrap
+XGBoost,-0.3334709808201557,-0.3799012587854148,-0.29160360518390105,7,2000,exploratorio_condicional_as_previsoes; sem ajuste e selecao por bootstrap

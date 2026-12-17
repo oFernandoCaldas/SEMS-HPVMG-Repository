@@ -1,0 +1,257 @@
+[
+  {
+    "arquivo": ".gitattributes",
+    "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+    "bytes": 8
+  },
+  {
+    "arquivo": "README.md",
+    "sha256": "3bed40ea71c362cb4204cb5c1cb1c81a5197c59b11aa52c50a22e08bea249f12",
+    "bytes": 8899
+  },
+  {
+    "arquivo": "modelos_v3/KRR.joblib",
+    "sha256": "8c5174b01eb6229df5c9e60995b0fa0412dd1bf552355e50a42089b7eccd365a",
+    "bytes": 49105
+  },
+  {
+    "arquivo": "modelos_v3/MLP.joblib",
+    "sha256": "ef1406ad1e45ef868838e1a5848de2bd038769b4894a7fb70e54a21a2ef9a70c",
+    "bytes": 13154
+  },
+  {
+    "arquivo": "modelos_v3/SVR.joblib",
+    "sha256": "7d02e598df6f154e4158f98a948576961499b641118a7f9a8c7fbf2b22ac3f67",
+    "bytes": 36776
+  },
+  {
+    "arquivo": "modelos_v3/XGBoost.joblib",
+    "sha256": "047c3f52982ef9b00acbb6774063eec1a93b34b6454e66e6aa1263137c86572c",
+    "bytes": 5596
+  },
+  {
+    "arquivo": "modelos_v3/schema_modelos_finais_v3.json",
+    "sha256": "44a790adb84efa467f1ecbd46d11f55fe9d2f0ef080325e1ee67644040b54789",
+    "bytes": 2718
+  },
+  {
+    "arquivo": "referencia_v2/KRR.joblib",
+    "sha256": "5047092996aacb7f60af2041b28b3c2947e709387a68d663facf7f2fa7c8393c",
+    "bytes": 48052
+  },
+  {
+    "arquivo": "referencia_v2/LEIA_ME.md",
+    "sha256": "5a24a9fbf7c4e18bbae6352e789236827044ff0ff293aedb3c7df473594bb87f",
+    "bytes": 2209
+  },
+  {
+    "arquivo": "referencia_v2/MANIFEST_SHA256.json",
+    "sha256": "3e43bf610fa21163d3de3e28bfe9fb386e9267aa06323de263425ecf7e561feb",
+    "bytes": 5312
+  },
+  {
+    "arquivo": "referencia_v2/MLP.joblib",
+    "sha256": "06c7f07b481dbe6d5252355de5f1585470ac5e49e4304a0ebd30de8f1523c8ee",
+    "bytes": 9439
+  },
+  {
+    "arquivo": "referencia_v2/P01) Recepção e armazenamento de dados operacionais.txt",
+    "sha256": "0ec8011da7969fdb8f36b231011646530221c838c3ea8796f2abc04bc7b39a3b",
+    "bytes": 487
+  },
+  {
+    "arquivo": "referencia_v2/P02) Obtenção das previsões meteorológicas.txt",
+    "sha256": "657fe42cf9287f92473a3a9d93ebba68cea291d1562580a44a684f68cd080f99",
+    "bytes": 519
+  },
+  {
+    "arquivo": "referencia_v2/P03) Inferência e armazenamento da geração prevista.txt",
+    "sha256": "6cd2b21b9993ab472bf2b18eb78f394457d1660362023efef37a7b291df2fdc5",
+    "bytes": 879
+  },
+  {
+    "arquivo": "referencia_v2/P04) Verificação e emissão de alarmes meteorológicos.txt",
+    "sha256": "ebdda773850a3da4806fc25f35aa18455edfa0809b6827e5e258071c5366d7da",
+    "bytes": 925
+  },
+  {
+    "arquivo": "referencia_v2/P05) Consulta conversacional ao banco de dados.txt",
+    "sha256": "81299c2ca818b8603bbf7de3c8704b2c8e5be97f83aa90d74322b319b62f8571",
+    "bytes": 779
+  },
+  {
+    "arquivo": "referencia_v2/P06) Apresentação supervisória e consulta ao histórico.txt",
+    "sha256": "8ac020526eeaff3456294f91ee39704f68ed6dc5be9a8e0e31d931986a99c49c",
+    "bytes": 509
+  },
+  {
+    "arquivo": "referencia_v2/RELATORIO.md",
+    "sha256": "36864625d84ebc4cffc946b7ff0c015227df856c72a98c858c6aaafdf9b6af05",
+    "bytes": 5630
+  },
+  {
+    "arquivo": "referencia_v2/SVR.joblib",
+    "sha256": "85b3875abe6d82442f1f07256bdef059acfeb248f642396d434c2999363bd695",
+    "bytes": 12776
+  },
+  {
+    "arquivo": "referencia_v2/Validacao_externa_agosto2026.xlsx",
+    "sha256": "1e4efa77d01b6cfe3631c321140d5ed5617d3bde710d631bd506892300fd1ba2",
+    "bytes": 231140
+  },
+  {
+    "arquivo": "referencia_v2/XGBoost.joblib",
+    "sha256": "6009e2e84a75ceaab54655d26bda267d71aab3f4168cd61733cbf41402f0f108",
+    "bytes": 41057
+  },
+  {
+    "arquivo": "referencia_v2/auditoria.json",
+    "sha256": "cb97ce7ac511d310ba385f7171e67ae485f8639832b1dfafcc6b4e7041c2bece",
+    "bytes": 1209
+  },
+  {
+    "arquivo": "referencia_v2/comparacao_avaliacoes.csv",
+    "sha256": "c982ef30f0b0ea2cd1d5fb85e9275e38544c7eb03a54f00ddd7651f1662e890a",
+    "bytes": 829
+  },
+  {
+    "arquivo": "referencia_v2/comparacao_diaria_kWh.csv",
+    "sha256": "457af6dcb5119ebe20d6424938daed34a391eabbc3a0827387ca3c9fe816e7bb",
+    "bytes": 4016
+  },
+  {
+    "arquivo": "referencia_v2/dominio_entradas.csv",
+    "sha256": "8ede1ae588a0022bd973b221ff57bfade4e61012dea5002ba52fd318fa9cb54d",
+    "bytes": 187
+  },
+  {
+    "arquivo": "referencia_v2/entradas_horarias.csv",
+    "sha256": "d0ea6a530b4a85f069e19ca331ba6df9c3915a46d7630940889c06e308bcfab5",
+    "bytes": 87203
+  },
+  {
+    "arquivo": "referencia_v2/fontes_sha256.json",
+    "sha256": "83ae3e3fb6527b811e1bca659a063053166d907d5e6d0c8f2670ce6682deaf81",
+    "bytes": 276
+  },
+  {
+    "arquivo": "referencia_v2/metricas_diarias.csv",
+    "sha256": "154f7c4ec391b56b2f6ed5016ab7dd706995305783a60c98a663b0d0fa8ec822",
+    "bytes": 34933
+  },
+  {
+    "arquivo": "referencia_v2/metricas_gerais.csv",
+    "sha256": "a51f605e62173843e18802666c9414405377d426d0cec1437201cd03b0f29ef7",
+    "bytes": 1249
+  },
+  {
+    "arquivo": "referencia_v2/open-meteo-31.81S52.36W14m - 31-07-26 - 31-08-26(1).xlsx",
+    "sha256": "8df0cc6cc9e8d8c724a244c0705a7b5feacd88e724b823d00a71d4f00a06f8e1",
+    "bytes": 9668
+  },
+  {
+    "arquivo": "referencia_v2/previsoes_horarias_auditoria.csv",
+    "sha256": "8a7b18f887821dc44028f06f8b333e5607a64976bb18f3b608d66f31dd6718ef",
+    "bytes": 324977
+  },
+  {
+    "arquivo": "referencia_v2/requirements.txt",
+    "sha256": "dbabec43e70727b84d142405b3849df0d6e7f0b8a81dedbed9e2330ec5f0eae8",
+    "bytes": 195
+  },
+  {
+    "arquivo": "referencia_v2/schema_modelos_finais.json",
+    "sha256": "f9bb0122a44d40f6d958d55d71e92d9661ad7e46ce768a26bc34ece9f33dc087",
+    "bytes": 3266
+  },
+  {
+    "arquivo": "referencia_v2/sgie_estimators.py",
+    "sha256": "03a1a34b6491f9cd7426f9c831d2d4bc044b2d0a1f0572b2898178ead11e08ed",
+    "bytes": 740
+  },
+  {
+    "arquivo": "referencia_v2/treino_referencia.csv",
+    "sha256": "73a50abda5ed20dfa67a9466e7fa388c84db8a0822fbb9f7b660ab9d58d04b4f",
+    "bytes": 85993
+  },
+  {
+    "arquivo": "referencia_v2/validar_agosto2026.py",
+    "sha256": "81287b4785164c053aa3e7321668a789b04a2cdbe9500899bd6e9360949559ea",
+    "bytes": 8797
+  },
+  {
+    "arquivo": "referencia_v2/workbook_data.json",
+    "sha256": "d557cfdab1f29e88c1716651807138229a8c540daf629c47925e2bd43221247e",
+    "bytes": 797443
+  },
+  {
+    "arquivo": "requirements_v3.txt",
+    "sha256": "d42974bc8a111d15e80381f0da61fc0fb4411bca9c10e9337023bbc341dd8560",
+    "bytes": 225
+  },
+  {
+    "arquivo": "resultados_v3/RELATORIO_VALIDACAO_V3.md",
+    "sha256": "9931218c9a616ae03560ebd2f2a7b9c3b629d6ffda08afd7f4dbbda19d59e091",
+    "bytes": 4349
+  },
+  {
+    "arquivo": "resultados_v3/auditoria_v3.json",
+    "sha256": "25cdf52f35b0df7ed9990174426ffc8bc60244a77e5b31b33f7c4d94b6e74682",
+    "bytes": 1772
+  },
+  {
+    "arquivo": "resultados_v3/comparacao_agregada_descritiva.csv",
+    "sha256": "4e922ea6bea0d8a6276d9ba228205eeb7094037fa1e8e9420fbab2dbe9ac9852",
+    "bytes": 937
+  },
+  {
+    "arquivo": "resultados_v3/comparacao_diaria_pareada_kWh.csv",
+    "sha256": "e30e518d8c3992df48d4c03d53f45154645e0ccef219a1bf85724f5cc0908922",
+    "bytes": 5898
+  },
+  {
+    "arquivo": "resultados_v3/comparacao_pareada_v2_v3.csv",
+    "sha256": "19b02d999e44605970ecbf7dbb6d240f983573cb1d52aace8420c898f48b8c63",
+    "bytes": 2041
+  },
+  {
+    "arquivo": "resultados_v3/graficos/energia_diaria_pareada_v3.png",
+    "sha256": "9448918232c3f195010253b050e8ee95710a73257962d8f7d3299e7b5035b2ae",
+    "bytes": 232156
+  },
+  {
+    "arquivo": "resultados_v3/graficos/mae_pareado_v2_v3.png",
+    "sha256": "6763ac2707d12ccb80d28e1a826f841d9d3641fbd3c8fb1bb968abee521f2bab",
+    "bytes": 37450
+  },
+  {
+    "arquivo": "resultados_v3/graficos/rmse_pareado_v2_v3.png",
+    "sha256": "cf2e33ea0192dd145d86dad599fc72cf18347c35839b97b7363969c9ac3f1d44",
+    "bytes": 39486
+  },
+  {
+    "arquivo": "resultados_v3/metricas_diarias_v3.csv",
+    "sha256": "d5ec3b8080bd138f708607b4ccdecaf5c19efe0e58f5aeda858da89ccb052d2f",
+    "bytes": 26528
+  },
+  {
+    "arquivo": "resultados_v3/metricas_gerais_v3.csv",
+    "sha256": "038d6bf8cb496cf3bccf1b20c930bde707436345f25e6af11166da5428145670",
+    "bytes": 935
+  },
+  {
+    "arquivo": "resultados_v3/previsoes_horarias_v3.csv",
+    "sha256": "5bf5e8f7227b67017ff022a1295472b76bf3875a4d9786df37c21acbea2ba656",
+    "bytes": 346151
+  },
+  {
+    "arquivo": "sgie_estimators.py",
+    "sha256": "03a1a34b6491f9cd7426f9c831d2d4bc044b2d0a1f0572b2898178ead11e08ed",
+    "bytes": 740
+  },
+  {
+    "arquivo": "validar_agosto2026_v3.py",
+    "sha256": "e133e38b75651a52f24bb49b6d02077af81dc2c61407202097756cd2defea38b",
+    "bytes": 15471
+  }
+]

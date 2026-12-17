@@ -1,0 +1,23 @@
+P06) Apresentação supervisória e consulta ao histórico
+
+AO ATUALIZAR o painel:
+
+    APRESENTAR os valores operacionais disponíveis
+
+    APRESENTAR as curvas e somas de geração prevista
+
+    APRESENTAR os alertas e suas orientações
+
+FIM
+
+AO SOLICITAR um histórico:
+
+    DEFINIR a variável ou o tipo de registro e o período
+
+    CONSULTAR os registros correspondentes no InfluxDB
+
+    ORGANIZAR os resultados por horário
+
+    APRESENTAR os resultados em gráfico ou lista
+
+FIM

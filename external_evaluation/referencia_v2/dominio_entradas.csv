@@ -1,0 +1,4 @@
+variavel,min_treino,max_treino,min_externo,max_externo,fora_faixa
+GHI,2.0,1089.0,5.0,735.0,0
+AirTemperature,4.2,36.8,5.3,27.4,0
+WindSpeed,0.0,10.25,0.3055555555555556,7.472222222222221,0

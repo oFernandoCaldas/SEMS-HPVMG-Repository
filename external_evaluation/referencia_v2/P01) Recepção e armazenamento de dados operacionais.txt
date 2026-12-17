@@ -1,0 +1,19 @@
+P01) Recepção e armazenamento de dados operacionais
+
+AO RECEBER um pacote de dados operacionais:
+
+    EXTRAIR os valores disponíveis de potência, SOC e energia
+
+    DESCARTAR valores nulos ou inconsistentes
+
+    ADEQUAR as unidades ao padrão de armazenamento
+
+    ASSOCIAR cada valor à variável e ao respectivo horário
+
+    ORGANIZAR os registros para armazenamento no InfluxDB
+
+    ARMAZENAR os registros
+
+    ENCAMINHAR os valores ao painel supervisório
+
+FIM

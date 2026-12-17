@@ -1,0 +1,30 @@
+P03) Inferência e armazenamento da geração prevista
+
+AO SOLICITAR a previsão de geração:
+
+    ORGANIZAR GHI, temperatura e vento na ordem esperada pelo modelo
+
+    ADEQUAR as unidades e o alinhamento temporal ao treinamento
+
+    ENVIAR as entradas ao serviço de inferência Flask
+
+    SE ocorrer falha de comunicação:
+        APRESENTAR o erro
+        ENCERRAR esta solicitação
+    FIM SE
+
+    EXECUTAR o modelo com os transformadores ajustados no treinamento
+
+    OBTER as estimativas na unidade original do alvo
+
+    LIMITAR as estimativas entre zero e o máximo do treinamento
+
+    ASSOCIAR cada estimativa ao respectivo intervalo horário
+
+    ARMAZENAR estimativas, identificação do modelo e data de emissão
+
+    SOMAR as estimativas dos horários retornados
+
+    APRESENTAR a curva horária e a soma das estimativas no painel
+
+FIM

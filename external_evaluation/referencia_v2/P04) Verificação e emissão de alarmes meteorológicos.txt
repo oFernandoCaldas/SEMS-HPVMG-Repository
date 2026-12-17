@@ -1,0 +1,34 @@
+P04) Verificação e emissão de alarmes meteorológicos
+
+DEFINIR LIMITE_VENTO = 30 km/h
+
+RECEBER LIMITE_TEMPERATURA_MINIMA
+RECEBER LIMITE_TEMPERATURA_MAXIMA
+
+AO ANALISAR as previsões meteorológicas:
+
+    IDENTIFICAR horários com vento > LIMITE_VENTO
+
+    IDENTIFICAR horários com temperatura < LIMITE_TEMPERATURA_MINIMA
+
+    IDENTIFICAR horários com temperatura > LIMITE_TEMPERATURA_MAXIMA
+
+    PARA CADA condição com horários identificados:
+
+        COMPOR mensagem com a condição e o período previsto
+
+        SE a condição for vento:
+            ORIENTAR a avaliação do modo BACKUP e da reserva das baterias
+        SENÃO:
+            INFORMAR possível aumento de consumo com climatização
+        FIM SE
+
+        APRESENTAR o alerta no painel
+
+        ENCAMINHAR a mensagem para envio por e-mail
+
+        REGISTRAR o alerta e seu horário no InfluxDB
+
+    FIM PARA
+
+FIM
